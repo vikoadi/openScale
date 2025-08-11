@@ -165,6 +165,9 @@ public class BluetoothFactory {
         if(deviceName.equals("ES-CS20M")){
             return new BluetoothESCS20M(context);
         }
+        if (deviceName.equals("da")){
+            return new BluetoothVTrumpScale(context);
+        }
         return null;
     }
 
